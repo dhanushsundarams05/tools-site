@@ -36,7 +36,7 @@ export default function Header(){
         {/* Navigation */}
         <nav>
           <Link to="/tools" style={{marginRight:12, color:'#fff'}}>Tools</Link>
-          <Link to="/blog" style={{color:'#fff'}}>Blog</Link>
+          {/* <Link to="/blog" style={{color:'#fff'}}>Blog</Link> */}
         </nav>
       </div>
     </header>

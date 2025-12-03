@@ -5,8 +5,8 @@ import posts from '../data/posts/index.json'
 export default function Home(){
   return (
     <div>
-      <h1 style={{fontSize:28}}>Free Tools, Wishes & Career Guides</h1>
-      <p className="card" style={{marginTop:12}}>Build fast-react tools and content. Example tools: EMI, Age calculator.</p>
+      <h1 style={{fontSize:28}}>Free Online Calculators & Tools</h1>
+      <p className="card" style={{marginTop:12}}>Discover simple, fast and useful tools built to save your time — from daily utilities to personal calculators.</p>
 
       <section style={{marginTop:20}}>
         <h2>Popular tools</h2>
@@ -18,7 +18,7 @@ export default function Home(){
         </div>
       </section>
 
-      <section style={{marginTop:20}}>
+      {/* <section style={{marginTop:20}}>
         <h2>Latest posts</h2>
         <ul>
           {posts.slice(0,5).map(p=>(
@@ -26,7 +26,7 @@ export default function Home(){
           ))}
         </ul>
         <p><Link to="/blog">Read all posts</Link></p>
-      </section>
+      </section> */}
     </div>
   )
 }
